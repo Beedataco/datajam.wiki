@@ -1,5 +1,5 @@
 Bienvenidos al proyecto!
-Esta es una plataforma de convergencia, que permitirá modelar tantas fuentes cómo sea posible para lograr una perspectiva visual de la situación de las obras públicas
+Esta es una plataforma de seguimiento visual y georreferenciado de la ejecución de obras públicas a nivel nacional, generada a partir de la consulta de múltiples fuentes de datos. Este producto es desarrollado en el marco del Datajam 2022 enfocado hacia temas de transparencia en entidades públicas.
 
 ## Reto Datajam 2022:
 Uso de datos para la transparencia (id 33292) propuesto por Manuela Serrano Romero del Ministerio TIC, en la categoría de Usabilidad de los datos abiertos que tiene como beneficiarios a Ciudadan@s, Sociedad Civil y entidades públicas.
