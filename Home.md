@@ -7,6 +7,10 @@ Esta es una plataforma de convergencia, que permitirá modelar tantas fuentes c�
 ## Descripción Proyecto: 
 Queremos construir una plataforma que permita la convergencia de múltiples fuentes de datos públicos, un lugar no sólo de almacenamiento individual de los reportes de diferentes entidades sino de consolidación de estos en un contexto visual
 
+## Justificación
+Los datos abiertos deben estar interconectados y correlacionados para poder facilitar información incremental y complementaria, este proyecto permite utilizar un elemento muy común en la data como la georreferenciación para iniciar un gran modelo de datos abiertos interconectados y visibilizados
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
