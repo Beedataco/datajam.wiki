@@ -10,13 +10,13 @@ Actualización semanal (Actualizado)
 ![image](https://user-images.githubusercontent.com/37590009/202851529-fe9290ef-fb70-4d8b-99b3-1391cfd5a5e1.png)
 
 ## Fuentes Carreteras
-Operación de pasajeros y despacho de vehículos en la modalidad de transporte de pasajeros por carretera: https://www.datos.gov.co/resource/eh75-8ah6.csv
-Sectores Críticos de siniestralidad vial: https://www.datos.gov.co/resource/rs3u-8r4q.csv
-Tarifas de Peajes ANI: https://www.datos.gov.co/resource/7gj8-j6i3.csv
-Tráfico Vehicular ANI: https://www.datos.gov.co/resource/8yi9-t44c.csv
-Recaudo Vehicular ANI: https://www.datos.gov.co/resource/qac6-9mkr.csv
-ANI carreteras: https://aniscopio.ani.gov.co/datos-abiertos
-Peajes Geográficos - ANI: [Peajes_-ANI.csv](https://github.com/Beedataco/datajam/files/10047542/Peajes_-ANI.csv)
+*Operación de pasajeros y despacho de vehículos en la modalidad de transporte de pasajeros por carretera: https://www.datos.gov.co/resource/eh75-8ah6.csv
+*Sectores Críticos de siniestralidad vial: https://www.datos.gov.co/resource/rs3u-8r4q.csv
+*Tarifas de Peajes ANI: https://www.datos.gov.co/resource/7gj8-j6i3.csv
+*Tráfico Vehicular ANI: https://www.datos.gov.co/resource/8yi9-t44c.csv
+*Recaudo Vehicular ANI: https://www.datos.gov.co/resource/qac6-9mkr.csv
+*ANI carreteras: https://aniscopio.ani.gov.co/datos-abiertos
+*Peajes Geográficos - ANI: [Peajes_-ANI.csv](https://github.com/Beedataco/datajam/files/10047542/Peajes_-ANI.csv)
 
 
 ## Para revisión - Estado del arte
