@@ -1,6 +1,9 @@
 Bienvenidos al proyecto!
 Esta es una plataforma de convergencia, que permitirá modelar tantas fuentes cómo sea posible para lograr una perspectiva visual de la situación de las obras públicas
 
+## Reto Datajam 2022:
+Uso de datos para la transparencia (id 33292) propuesto por Manuela Serrano Romero del Ministerio TIC, en la categoría de Usabilidad de los datos abiertos que tiene como beneficiarios a Ciudadan@s, Sociedad Civil y entidades públicas.
+
 ## Propósito:
  Visibilizar la evolución de inversión pública en el contexto de la georreferenciación
 
