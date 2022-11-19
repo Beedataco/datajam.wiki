@@ -31,5 +31,7 @@ Desarrolladora backend con conocimientos en diferentes lenguajes de programació
 
 
 
-## Mabel
+## Mabel Andrea Zabala Pérez
+### Científica de datos
+Economista, Estadística, Magister en Economía Aplicada al Desarrollo, Especialista en Administración y Finanzas Públicas, Estudiante de Especialización en Analítica y Big data. Con más de 7 años de experiencia aplicando diferentes técnicas de analítica de datos y brindando asesoría estadística en diferentes entidades del sector público y privado.
 
