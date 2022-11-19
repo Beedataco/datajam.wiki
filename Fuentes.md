@@ -9,7 +9,7 @@ Actualización semanal (Actualizado)
 ![image](https://user-images.githubusercontent.com/37590009/202851521-62e91bcb-0704-43fa-9211-d8ec200053d1.png)
 ![image](https://user-images.githubusercontent.com/37590009/202851529-fe9290ef-fb70-4d8b-99b3-1391cfd5a5e1.png)
 
-## Fuentes Carreteras
+## Fuentes Carreteras (CSV)
 * Operación de pasajeros y despacho de vehículos en la modalidad de transporte de pasajeros por carretera: https://www.datos.gov.co/resource/eh75-8ah6.csv
 * Sectores Críticos de siniestralidad vial: https://www.datos.gov.co/resource/rs3u-8r4q.csv (MELISSA)
 * Tarifas de Peajes ANI: https://www.datos.gov.co/resource/7gj8-j6i3.csv (BRENDA)
@@ -17,6 +17,15 @@ Actualización semanal (Actualizado)
 * Recaudo Vehicular ANI: https://www.datos.gov.co/resource/qac6-9mkr.csv (BRENDA)
 * Peajes Geográficos - ANI: [Peajes_-ANI.csv](https://github.com/Beedataco/datajam/files/10047542/Peajes_-ANI.csv) (BRENDA) 
 * Concesiones carreteras ANI: [Concesiones_Carreteras_-_ANI.csv](https://github.com/Beedataco/datajam/files/10047568/Concesiones_Carreteras_-_ANI.csv) (MELISSA)
+
+## Fuentes Carreteras (JSON)
+* Operación de pasajeros y despacho de vehículos en la modalidad de transporte de pasajeros por carretera: https://www.datos.gov.co/resource/eh75-8ah6.json
+* Sectores Críticos de siniestralidad vial: https://www.datos.gov.co/resource/rs3u-8r4q.json
+* Tarifas de Peajes ANI:https://www.datos.gov.co/resource/7gj8-j6i3.json
+* Tráfico Vehicular ANI: https://www.datos.gov.co/resource/8yi9-t44c.json
+* Recaudo Vehicular ANI: https://www.datos.gov.co/resource/qac6-9mkr.json
+* Peajes Geográficos - ANI: https://aniscopio-sig-publico-animapas.hub.arcgis.com/datasets/c9b866bbd1d94cfe84954af7915827a5_0/explore?location=6.243211%2C-74.749630%2C6.69
+* Concesiones carreteras ANI:  https://aniscopio-sig-publico-animapas.hub.arcgis.com/datasets/b29447e238b74f69954fcc3513178993_1/explore?location=5.810100%2C-74.641215%2C5.86
 
 
 
