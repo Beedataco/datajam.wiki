@@ -5,7 +5,7 @@ Esta es una plataforma de seguimiento visual y georreferenciado de la ejecución
 Uso de datos para la transparencia (id 33292) propuesto por Manuela Serrano Romero del Ministerio TIC, en la categoría de Usabilidad de los datos abiertos que tiene como beneficiarios a Ciudadan@s, Sociedad Civil y entidades públicas.
 
 ## Propósito:
-Calificar la ejecución de obras públicas en el contexto de la georreferenciación
+Brindar información georrefenciada sobre la ejecución de obras públicas que permitan evaluar su desempeño, factores asociados y posible riesgo de corrupción.
 
 ## Descripción Proyecto: 
 Queremos construir una plataforma que permita la convergencia de múltiples fuentes de datos públicos, un lugar no sólo de almacenamiento individual de los reportes de diferentes entidades sino de consolidación de estos en un contexto visual
