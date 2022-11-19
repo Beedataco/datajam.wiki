@@ -12,3 +12,8 @@ Orientación al área de analítica, con buen nivel de relacionamiento, manejo d
 **Educación:**
 * Ingeniero de sistemas, Universidad del Valle (2018)
 * Especialización en Analítica de Big Data, Universidad Autónoma de Occidente (En curso)
+
+## Manuela Espinosa Gómez
+### Desarrolladora Backend
+Desarrolladora backend con conocimientos en diferentes lenguajes de programación: Python, Javascript y C. He trabajado con Node.Js y Flask como frameworks de desarrollo integradas con diferentes bases de datos como PostgreSQL, MySQL y mongoDB y diseño de APIs con Express.Js 
+
