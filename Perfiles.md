@@ -1,2 +1,13 @@
 Santiago Pino
 Profesional en Finanzas y Relaciones Internacionales con Maestría en Administración, Experiencia de más de 10 años en planeación financiera, desarrollo de procesos organizacionales para pequeñas y grandes empresas, innovación en operaciones y productos, los últimos 3 años gerenciando empresas de base tecnológica.
+
+## Andre Muñoz Espinosa
+### Ingeniero de datos
+Ingeniero de sistemas con más de 10 años de experiencia en diferentes industrias con 4 años de experiencia específica como ingeniero de datos, desarrollando procesos de ETL y construcción de modelos dimensionales con Python, R, Spark y SQL. 
+Experiencia en ambientes Cloud (Azure) implementando Pipelines para construcción de ETL's con Azure Datafactory, Azure Blob Storage, Azure Data Lake Store y Azure Databricks. 
+Experiencia en diseño y desarrollo de bases de datos, creación de vistas e implementación procedimientos almacenados en SQL Server, MariaDB, Postgress y Oracle. 
+Habilidades en el desarrollo de tableros para visualización de datos (dashboards) con herramientas como Power BI, Tableau y Qlik Sense. 
+Orientación al área de analítica, con buen nivel de relacionamiento, manejo de clientes y trabajo en equipo.
+### Educación:
+* Ingeniero de sistemas, Universidad del Valle (2018)
+* Especialización en Analítica de Big Data, Universidad Autónoma de Occidente (En curso)
