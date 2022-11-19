@@ -15,5 +15,12 @@ Orientación al área de analítica, con buen nivel de relacionamiento, manejo d
 
 ## Manuela Espinosa Gómez
 ### Desarrolladora Backend
-Desarrolladora backend con conocimientos en diferentes lenguajes de programación: Python, Javascript y C. He trabajado con Node.Js y Flask como frameworks de desarrollo integradas con diferentes bases de datos como PostgreSQL, MySQL y mongoDB y diseño de APIs con Express.Js 
+Desarrolladora backend con conocimientos en diferentes lenguajes de programación: Python, Javascript y C. He trabajado con Node.Js y Flask como frameworks de desarrollo integradas con diferentes bases de datos como PostgreSQL, MySQL y mongoDB y diseño de APIs con Express.Js.
+
+**Habilidades técnicas adicionales:**
+* Git
+* Bash scripting
+* Html
+* Azure services
+* n8n
 
