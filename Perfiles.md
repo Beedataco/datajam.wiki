@@ -26,8 +26,8 @@ Desarrolladora backend con conocimientos en diferentes lenguajes de programació
 
 ## Brenda Hoyos
 ### Ingeniera de procesos Msc. 
-### Investigación de nuevos productos y procesos. Mejoramiento de procesos. Business Intelligence.  
-### Lenguajes: R, Python, SQL, Power BI, Bizagi
+Investigación de nuevos productos y procesos. Mejoramiento de procesos. Business Intelligence.  
+Lenguajes: R, Python, SQL, Power BI, Bizagi
 
 
 
