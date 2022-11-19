@@ -24,3 +24,7 @@ Desarrolladora backend con conocimientos en diferentes lenguajes de programació
 * Azure services
 * n8n
 
+## Brenda Hoyos
+### Ingeniera de procesos Msc. 
+###Investigación de nuevos productos y procesos. Mejoramiento de procesos. Business Intelligence.  
+###Lenguajes: R, Python, SQL, Power BI, Bizagi
