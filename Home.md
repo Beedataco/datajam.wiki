@@ -7,11 +7,11 @@ Uso de datos para la transparencia (id 33292) propuesto por Manuela Serrano Rome
 ## Propósito:
 Brindar información georrefenciada sobre la ejecución de obras públicas que permitan evaluar su desempeño, factores asociados y posible riesgo de corrupción.
 
-## Descripción Proyecto: 
+## Descripción  Proyecto: 
 Queremos construir una plataforma que permita la convergencia de múltiples fuentes de datos públicos, un lugar no sólo de almacenamiento individual de los reportes de diferentes entidades sino de consolidación de estos en un contexto visual
 
 ## Justificación
-Los datos abiertos deben estar interconectados y correlacionados para poder facilitar información incremental y complementaria, este proyecto permite utilizar un elemento muy común en la data como la georreferenciación para iniciar un gran modelo de datos abiertos interconectados y visibilizados
+Queremos construir una plataforma que permite hacer seguimiento a la ejecución de obras pública que permite la convergencia de múltiples fuentes de datos públicos, un lugar no sólo de almacenamiento individual de los reportes de diferentes entidades sino de consolidación de estos en un contexto visual.
 
 ## Premisas:
 * Cumplimiento de estándares: SDMX-JSON + geojson
