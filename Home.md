@@ -10,6 +10,12 @@ Queremos construir una plataforma que permita la convergencia de múltiples fuen
 ## Justificación
 Los datos abiertos deben estar interconectados y correlacionados para poder facilitar información incremental y complementaria, este proyecto permite utilizar un elemento muy común en la data como la georreferenciación para iniciar un gran modelo de datos abiertos interconectados y visibilizados
 
+## Premisas:
+* Cumplimiento de estándares: SDMX-JSON + geojson
+* Información contextual y complementaria: La información abierta debe crearse dentro de un contexto y con perspectivas que permitan generar contra peso, se poder cruzar dimensiones (tiempo, lugar, personas), con información de contratistas, veedurías ciudadanas y entidades contratantes.
+
+
+
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
