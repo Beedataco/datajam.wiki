@@ -17,6 +17,8 @@ Actualización semanal (Actualizado)
 * Recaudo Vehicular ANI: https://www.datos.gov.co/resource/qac6-9mkr.csv
 * ANI carreteras: https://aniscopio.ani.gov.co/datos-abiertos
 * Peajes Geográficos - ANI: [Peajes_-ANI.csv](https://github.com/Beedataco/datajam/files/10047542/Peajes_-ANI.csv)
+* Concesiones carreteras ANI: [Concesiones_Carreteras_-_ANI.csv](https://github.com/Beedataco/datajam/files/10047568/Concesiones_Carreteras_-_ANI.csv)
+
 
 
 ## Para revisión - Estado del arte
