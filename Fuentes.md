@@ -35,4 +35,6 @@ Actualización semanal (Actualizado)
 * [Yo Intervengo - Ganador Hackathon 2014](https://www.xataka.com.co/aplicaciones/yo-intervengo-la-app-colombiana-que-le-dara-el-poder-a-los-ciudadanos-de-quejarse)
 * [Arcgis - Opendata](https://hub.arcgis.com/search)
 
-### Obras civiles en Manizales (Dataset se ve completo): https://www.datos.gov.co/Gastos-Gubernamentales/Obras-p-blicas-en-ejecuci-n-en-Manizales/tbjp-ie7c/data
+### Obras civiles en Manizales (Dataset se ve completo): 
+https://www.datos.gov.co/Gastos-Gubernamentales/Obras-p-blicas-en-ejecuci-n-en-Manizales/tbjp-ie7c/data
+API: https://www.datos.gov.co/resource/tbjp-ie7c.json
